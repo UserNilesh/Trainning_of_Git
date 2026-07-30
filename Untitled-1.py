@@ -8,3 +8,4 @@ Df_schema = StructType([StructField('Customer_id',IntegerType(),True),StructFiel
 
 df = spark.read.format("csv").option("header","true").schema(Df_schema).load(r"D:\datasets\A_my_dataset\Customers1.txt")
 df.show()
+print(f'The count is {df.count()}')
